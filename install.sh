@@ -16,4 +16,5 @@ link() {
 }
 
 link mods/files-edit mods/files-edit
+link mods/spaces-nesting mods/spaces-nesting
 link layouts/main-mine.json layouts/main-mine.json
