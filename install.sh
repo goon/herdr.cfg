@@ -1,12 +1,12 @@
 #!/usr/bin/env sh
-# Source of truth for personal Herdr mods/layouts lives in ~/labs/herdrcfg.
+# Source of truth for personal Herdr mods/layouts lives in ~/labs/herdr.cfg.
 # The live app loads from ~/.config/herdr-app, so link the clones in.
 set -eu
-src=$HOME/labs/herdrcfg
+src=$HOME/labs/herdr.cfg
 dst=$HOME/.config/herdr-app
 
 link() {
-  # link <source under herdrcfg> <target under ~/.config/herdr-app>
+  # link <source under herdr.cfg> <target under ~/.config/herdr-app>
   if [ -e "$dst/$2" ] && [ ! -L "$dst/$2" ]; then
     echo "refusing to replace real path: $dst/$2" >&2
     exit 1
